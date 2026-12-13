@@ -28,3 +28,6 @@ An Android port wrapper for the classic PC open-world action game. This reposito
 * Android 8.0 or higher
 * A legal copy of the original PC game
 * Enough free internal storage space for the original PC game files and mods
+
+## Community & Discussion
+Join our [Discord Server](https://discord.gg/2MY7W39kBg) to discuss the project, share feedback, or get setup help.
