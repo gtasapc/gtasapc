@@ -1,16 +1,30 @@
-## Hi there 👋
+# gtasapc
 
-<!--
-**gtasapc/gtasapc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+An Android port wrapper for the classic PC open-world action game. This repository provides the executable APK only.
 
-Here are some ideas to get you started:
+## Features
+* **Seamless Input Switching:** Full support for touch controls, gamepads, and mouse input on the fly with properly mapped controls.
+* **Enhanced Visuals:** Improved graphics rendering compared to the original mobile release.
+* **Bug Fixes:** Resolves core gameplay and stability issues from the original PC and mobile versions.
+* **Modding Support:** Includes limited CLEO5 script support and built-in Modloader functionality for custom assets (`.dff`, `.txd`) and scripts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Disclaimer & Legal Notice
+* **No Game Assets Included:** This project does not contain copyrighted code, textures, audio, or licensed assets.
+* **BYOG (Bring Your Own Game):** You must own a legitimate copy of the original PC version to supply the required game files.
+* **Anti-Piracy Policy:** This repository strictly opposes piracy. Requests for copyrighted files, cracks, or illegal downloads will be ignored and deleted.
+
+## Installation & Setup
+1. Download the latest APK from the **Releases** tab.
+2. Install the APK on your Android device (enable "Install from Unknown Sources" if prompted).
+3. Create a folder named `GTASA` in the root of your internal storage (`/storage/emulated/0/GTASA`). This is the default directory, though you can change the path if needed.
+4. Copy the required data files from your legal PC installation into your game folder.
+5. Launch the app and grant storage permissions if requested.
+
+## Modding
+* **CLEO5:** Place compatible scripts inside the `cleo` folder within your game directory. Note that support is limited, so complex PC-specific opcodes may not work.
+* **Modloader:** Drop custom models (`.dff`), textures (`.txd`), and supported scripts into the `modloader` folder within your game directory.
+
+## Requirements
+* Android 8.0 or higher
+* A legal copy of the original PC game
+* Enough free internal storage space for the original PC game files and mods
