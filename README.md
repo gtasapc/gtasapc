@@ -1,6 +1,9 @@
 # gtasapc
 
 An Android port wrapper for the classic PC open-world action game. This repository provides the executable APK only.
+Issues are expected, this is the first PUBLIC build.
+
+[Please report issues and request features (super heroes and goofy requests are declined!)](https://github.com/gtasapc/gtasapc/issues)
 
 ## Features
 * **Seamless Input Switching:** Full support for touch controls, gamepads, and mouse input on the fly with properly mapped controls.
@@ -14,7 +17,7 @@ An Android port wrapper for the classic PC open-world action game. This reposito
 * **Anti-Piracy Policy:** This repository strictly opposes piracy. Requests for copyrighted files, cracks, or illegal downloads will be ignored and deleted.
 
 ## Installation & Setup
-1. Download the latest APK from the **Releases** tab.
+1. [Download the latest APK from the **Releases** tab (click this text !!!)](https://github.com/gtasapc/gtasapc/releases/latest)
 2. Install the APK on your Android device (enable "Install from Unknown Sources" if prompted).
 3. Create a folder named `GTASA` in the root of your internal storage (`/storage/emulated/0/GTASA`). This is the default directory, though you can change the path if needed.
 4. Copy the required data files from your legal PC installation into your game folder.
@@ -31,7 +34,3 @@ An Android port wrapper for the classic PC open-world action game. This reposito
 
 ## Community & Discussion
 Join our [Discord Server](https://discord.gg/2MY7W39kBg) to discuss the project, share feedback, or get setup help.
-
-## Downloads
-[Get the latest executable HERE!](https://github.com/gtasapc/gtasapc/releases/latest)
-Issues are expected, this is the first PUBLIC build. [Please report issues and request features (super heroes and goofy requests are declined!)](https://github.com/gtasapc/gtasapc/issues)
