@@ -31,3 +31,7 @@ An Android port wrapper for the classic PC open-world action game. This reposito
 
 ## Community & Discussion
 Join our [Discord Server](https://discord.gg/2MY7W39kBg) to discuss the project, share feedback, or get setup help.
+
+## Downloads
+[Get the latest executable HERE!](https://github.com/gtasapc/gtasapc/releases/latest)
+Issues are expected, this is the first PUBLIC build. [Please report issues and request features (super heroes and goofy requests are declined!)](https://github.com/gtasapc/gtasapc/issues)
