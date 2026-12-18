@@ -28,8 +28,8 @@ Issues are expected, this is the first PUBLIC build.
 * **Modloader:** Drop custom models (`.dff`), textures (`.txd`), and supported scripts into the `modloader` folder within your game directory.
 
 ## Customisation and files
-The game comes with customcontrols.txd file built-in. If you want to replace it, **do not** replace it inside APK. Only add textures that need to be changed in a standalone **CUSTOMCONTROLS.TXD** file and put it in models/ directory. If it has no, lets say, texture "A", it will be loaded from the TXD inside APK.
-"Documents" folder from PC is moved to the "userdata" inside the game files. That's where your save files live. It also supports "User Tracks" a.k.a. MP3 Player, it is gonna be inside "userdata/User Tracks".
+* The game comes with customcontrols.txd file built-in. If you want to replace it, **do not** replace it inside APK. Only add textures that need to be changed in a standalone **CUSTOMCONTROLS.TXD** file and put it in models/ directory. If it has no, lets say, texture "A", it will be loaded from the TXD inside APK.
+* "Documents" folder from PC is moved to the "userdata" inside the game files. That's where your save files live. It also supports "User Tracks" a.k.a. MP3 Player, it is gonna be inside "userdata/User Tracks".
 
 ## Requirements
 * Android 8.0 or higher
