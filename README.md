@@ -34,8 +34,9 @@ Issues are expected, this is the first PUBLIC build.
 
 ## Requirements
 * Android 8.0 or higher
-* A legal copy of the original PC game
+* A legal copy of the original PC game (.exe and .dll files are not needed and will do nothing)
 * Enough free internal storage space for the original PC game files and mods
+* OpenGLES 3.2 only
 
 ## Community & Discussion
 Join our [Discord Server](https://discord.gg/2MY7W39kBg) to discuss the project, share feedback, or get setup help.
