@@ -43,7 +43,7 @@ Please read the template issues. If you still constantly spawn EMPTY issues or c
 * Mods are not priority but fixing them (if it's a little mistake in the CLEO5 implementation) - **possible**. Just create a **correct** issue.
 
 ## Requirements
-* Android 8.0 or higher, __only 64-bit devices are support now__
+* Android 8.0 or higher, __only 64-bit devices are supported now__
 * A legal copy of the original PC game (.exe and .dll files are not needed and will do nothing)
 * Enough free internal storage space for the original PC game files and mods
 * OpenGLES 3.2 only
