@@ -1,4 +1,5 @@
 # gtasapc
+A little website if you're not so comfortable reading this document: https://gtasapc.github.io (Running on GitHub Pages)
 
 An Android port wrapper for the classic PC open-world action game. This repository provides the executable APK only.
 Issues are expected, this is the first PUBLIC build.
@@ -51,4 +52,3 @@ Please read the template issues. If you still constantly spawn EMPTY issues or c
 
 ## Community & Discussion
 Join our [Discord Server](https://discord.gg/2MY7W39kBg) to discuss the project, share feedback, or get setup help.
-A little website if you're not so comfortable reading this document: https://gtasapc.github.io/ (Running on GitHub Pages)
