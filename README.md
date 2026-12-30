@@ -11,8 +11,10 @@ Please read the template issues. If you still constantly spawn EMPTY issues or c
 * **Seamless Input Switching:** Full support for touch controls, gamepads, and mouse input on the fly with properly mapped controls.
 * **Enhanced Visuals:** Improved graphics rendering compared to the original mobile release.
 * **Bug Fixes:** Resolves core gameplay and stability issues from the original PC and mobile versions.
-* **Modding Support:** Includes limited CLEO5 script support and built-in Modloader functionality for custom assets (such as `.dff`, `.txd`) and scripts.
-* **Keyboard button:** It was added since 1.0.4 but you have to enable it. Head to the "Redefine Controls > Touch Controls". Choose "Custom", click any empty button, "Edit Key". Now you see custom buttons you can add (multiple are possible too!). To add a button that opens keyboard you only need to click "KEYBOARD" at the top. Don't forget to save your changes.
+* **Modding Support:** Includes limited CLEO5 script support and built-in Modloader functionality for custom assets (such as `.dff`, `.txd`) and scripts. Limit Adjuster included.
+* **"Keyboard" button:** It was added since 1.0.4 but you have to enable it. Head to the "Redefine Controls > Touch Controls". Choose "Custom", click any empty button, "Edit Key". Now you see custom buttons you can add (multiple are possible too!). To add a button that opens keyboard you only need to click "KEYBOARD" at the top. Don't forget to save your changes.
+* **Gyroscope & Accelerator:** A full support for gyroscope aiming and a vehicle steering using accelerator.
+* **Improvements:** Various gameplay additions to improve your experience! GPS (including 3D routing), visible buttons and widgets in hint messages and many more.
 
 ## Disclaimer & Legal Notice
 * **No Game Assets Included:** This project does not contain copyrighted code, textures, audio, or licensed assets.
