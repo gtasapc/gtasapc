@@ -54,3 +54,9 @@ Please read the template issues. If you still constantly spawn EMPTY issues or c
 
 ## Community & Discussion
 Join our [Discord Server](https://discord.gg/2MY7W39kBg) to discuss the project, share feedback, or get setup help.
+
+## Preview
+<img width="693" height="318" alt="image" src="https://github.com/user-attachments/assets/de6e5e3a-ea5e-4fec-befd-9ae0c12eb3d6" /> <img width="693" height="318" alt="image" src="https://github.com/user-attachments/assets/cc756d75-0d3e-4239-b939-5c4a5db3f82f" /> <img width="693" height="318" alt="image" src="https://github.com/user-attachments/assets/c6a02f85-2f25-4a33-8577-711a829ad366" /> <img width="693" height="318" alt="image" src="https://github.com/user-attachments/assets/90a8b500-e762-4de4-b6a7-a120574687ff" />
+
+
+
